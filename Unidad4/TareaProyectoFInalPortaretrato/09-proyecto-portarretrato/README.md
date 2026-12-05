@@ -8,6 +8,9 @@
 
 Pipeline automático en Python que transforma fotografías estáticas en retratos animados combinando **FLUX.2-klein-4B** (restauración y estilización) con **LivePortrait** (animación facial guiada por video).
 
+# Video demo de demostracion
+- https://youtu.be/dupTmJfBCZY
+
 ## Cómo funciona (`portarretrato.py`)
 
 El script procesa por lotes todas las imágenes de `fotos_entrada/` en dos fases secuenciales para optimizar el uso de VRAM:
